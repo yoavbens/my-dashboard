@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "חדשות וכלכלה",
+    "links": [
+      { "id": 101, "title": "Ynet", "url": "https://www.ynet.co.il" },
+      { "id": 102, "title": "כלכליסט", "url": "https://www.calcalist.co.il" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "כלים למפתחים",
+    "links": [
+      { "id": 201, "title": "GitHub", "url": "https://github.com" },
+      { "id": 202, "title": "Stack Overflow", "url": "https://stackoverflow.com" }
+    ]
+  }
+]
